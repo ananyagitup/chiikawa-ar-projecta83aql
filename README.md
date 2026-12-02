@@ -1,1 +1,0 @@
-# chiikawa-ar-projecta83aql
